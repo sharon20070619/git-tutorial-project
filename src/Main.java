@@ -4,7 +4,8 @@ public class Main {
         Shop[] shops = new Shop[]{
             new Shop("福勝亭"),
             new Shop("雙月"),
-            new Shop("阜杭豆漿")
+            new Shop("阜杭豆漿"),
+            new Shop("福勝亭")
         };
 
         System.out.println("歡迎使用NTUB訂餐系統，以下為可點餐的店家：");
